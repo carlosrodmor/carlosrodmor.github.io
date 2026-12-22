@@ -1,0 +1,1 @@
+function e(e,{duration:t=500,root:n=document}={}){n.querySelectorAll(`[data-column]`).forEach((n,r)=>{let i=e?.[r];n.style.setProperty(`--column-duration`,`${t}ms`),i===void 0?n.style.removeProperty(`--column`):n.style.setProperty(`--column`,String(i))})}export{e as t};
