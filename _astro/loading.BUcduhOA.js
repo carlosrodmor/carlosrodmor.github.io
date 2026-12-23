@@ -1,0 +1,1 @@
+var e=[1e3,4e3],t=e=>new Promise(t=>setTimeout(t,e));async function n(e){return e.complete||await new Promise(t=>{for(let n of[`load`,`error`])e.addEventListener(n,t,{once:!0})}),e.naturalWidth>0}async function r(r){let{src:i}=r;for(let a of e){if(await n(r))break;await t(a),r.src=i}return await n(r)?(await r.decode().catch(()=>void 0),!0):!1}export{n,r as t};
