@@ -1,0 +1,1 @@
+function e(e){let{top:t,bottom:n}=e.getBoundingClientRect();return n>0&&t<innerHeight}export{e as t};

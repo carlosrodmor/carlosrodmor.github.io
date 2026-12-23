@@ -1,1 +1,0 @@
-function e({start:e,restOf:t,durationOf:n,nextFrame:r=(e,n)=>e+Math.sign(t(n)-e),show:i}){let a=e,o=t(e),s,c=()=>{let e=r(o,a);e!==o&&(o=e,i(o),s=setTimeout(c,n(o,a)))};return{play(e,t=0){e!==a&&(a=e,clearTimeout(s),s=setTimeout(c,t))},jump(e){a=e,clearTimeout(s),o=t(a),i(o)}}}export{e as t};
