@@ -1,0 +1,1 @@
+var e=e=>new Promise(t=>{let n=new IntersectionObserver(e=>{e.some(({isIntersecting:e})=>e)&&(n.disconnect(),t())},{root:document,rootMargin:`0px 0px -40% 0px`,threshold:.5});n.observe(e)});export{e as t};
