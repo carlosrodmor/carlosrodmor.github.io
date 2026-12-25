@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <circle cx="16" cy="16" r="16" fill="#f1f3f2" />
-  <circle cx="16" cy="16" r="14.5" fill="none" stroke="#383a39" stroke-width="2" />
-  <path
-    transform="translate(15.6 15.4) scale(.088)"
-    fill="#383a39"
-    d="M-54 -92V76L-14 40L14 102L46 87L18 27L72 24Z"
-  />
+  <g transform="translate(16 16) scale(.083)" fill="#383a39">
+    <path
+      d="M41 9A100 100 0 1 1 -17 -115M-41 -9A100 100 0 1 1 17 115"
+      fill="none"
+      stroke="#383a39"
+      stroke-width="42"
+    />
+    <circle cx="-17" cy="-115" r="33" />
+    <circle cx="17" cy="115" r="33" />
+  </g>
 </svg>
